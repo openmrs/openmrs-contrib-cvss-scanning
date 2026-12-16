@@ -42,10 +42,10 @@ def when_a_user_simulates_waiting_4_minutes_and_50_seconds_for_a_lockout(cursor:
     username = "" if username == "admin" else username
     
     select_lockout_query = """
-    SELECT user_property.property_value
-    FROM user_property
-    JOIN users ON users.user_id = user_property.user_id
-    WHERE user_property.property = 'lockoutTimestamp'
+    SELECT user_security_state.property_value
+    FROM user_security_state
+    JOIN users ON users.user_id = user_security_state.user_id
+    WHERE user_security_state.property = 'core.lockoutTimestamp'
     AND users.username = %s;
     """
     
@@ -65,10 +65,10 @@ def when_a_user_simulates_waiting_4_minutes_and_50_seconds_for_a_lockout(cursor:
     currentLockoutTimestamp += 10 * 1000
     
     update_lockout_query = """
-    UPDATE user_property
-    JOIN users ON users.user_id = user_property.user_id
-    SET user_property.property_value = %s
-    WHERE user_property.property = 'lockoutTimestamp'
+    UPDATE user_security_state
+    JOIN users ON users.user_id = user_security_state.user_id
+    SET user_security_state.property_value = %s
+    WHERE user_security_state.property = 'core.lockoutTimestamp'
     AND users.username = %s;
     """
     
@@ -82,10 +82,10 @@ def when_a_user_simulates_waiting_5_minutes_for_a_lockout(cursor:MySQLCursor, co
     username = "" if username == "admin" else username
     
     select_lockout_query = """
-    SELECT user_property.property_value
-    FROM user_property
-    JOIN users ON users.user_id = user_property.user_id
-    WHERE user_property.property = 'lockoutTimestamp'
+    SELECT user_security_state.property_value
+    FROM user_security_state
+    JOIN users ON users.user_id = user_security_state.user_id
+    WHERE user_security_state.property = 'core.lockoutTimestamp'
     AND users.username = %s;
     """
     
@@ -101,10 +101,10 @@ def when_a_user_simulates_waiting_5_minutes_for_a_lockout(cursor:MySQLCursor, co
     currentLockoutTimestamp -= 5 * 60 * 1000
     
     update_lockout_query = """
-    UPDATE user_property
-    JOIN users ON users.user_id = user_property.user_id
-    SET user_property.property_value = %s
-    WHERE user_property.property = 'lockoutTimestamp'
+    UPDATE user_security_state
+    JOIN users ON users.user_id = user_security_state.user_id
+    SET user_security_state.property_value = %s
+    WHERE user_security_state.property = 'core.lockoutTimestamp'
     AND users.username = %s;
     """
     
