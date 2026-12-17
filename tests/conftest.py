@@ -137,26 +137,26 @@ def cleanup_clear_user_lockout(request:FixtureRequest, cursor:MySQLCursor, conne
     # clear last attempted time
     
     delete_login_attempts = """
-    DELETE user_property
-    FROM user_property
-    JOIN users ON users.user_id = user_property.user_id
-    WHERE user_property.property = 'loginAttempts'
+    DELETE user_security_state
+    FROM user_security_state
+    JOIN users ON users.user_id = user_security_state.user_id
+    WHERE user_security_state.property = 'core.loginAttempts'
     AND users.username = %s;
     """
     
     delete_lockout_timestamp = """
-    DELETE user_property
-    FROM user_property
-    JOIN users ON users.user_id = user_property.user_id
-    WHERE user_property.property = 'lockoutTimestamp'
+    DELETE user_security_state
+    FROM user_security_state
+    JOIN users ON users.user_id = user_security_state.user_id
+    WHERE user_security_state.property = 'core.lockoutTimestamp'
     AND users.username = %s;
     """
     
     delete_last_login_timestamp = """
-    DELETE user_property
-    FROM user_property
-    JOIN users ON users.user_id = user_property.user_id
-    WHERE user_property.property = 'lastLoginTimestamp'
+    DELETE user_security_state
+    FROM user_security_state
+    JOIN users ON users.user_id = user_security_state.user_id
+    WHERE user_security_state.property = 'core.lastLoginTimestamp'
     AND users.username = %s;
     """
         

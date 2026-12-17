@@ -3,6 +3,7 @@
 __pycache__/
 
 tests/*/__pycache__/
+.venv
 
 # Generated test reports and artifacts
 detailed-report.html
