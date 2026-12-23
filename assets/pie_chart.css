@@ -1,4 +1,4 @@
-.chart-container-failed-tests { background: conic-gradient(#6929c4 0% 36.36%, #1192e8 36.36% 54.54%, #005d5d 54.54% 68.18%, #9f1853 68.18% 81.82%, #fa4d56 81.82% 90.91%, #570408 90.91% 95.46%, #198038 95.46% 100%); }
+.chart-container-failed-tests { background: conic-gradient(#6929c4 0% 34.78%, #1192e8 34.78% 52.17%, #005d5d 52.17% 65.21%, #9f1853 65.21% 78.25%, #fa4d56 78.25% 91.29%, #570408 91.29% 95.64%, #198038 95.64% 100%); }
 .chart-container-total-tests { background: conic-gradient(#002d9c 0% 24.28%, #ee538b 24.28% 47.4%, #1192e8 47.4% 65.9%, #6929c4 65.9% 77.46%, #9f1853 77.46% 84.4%, #b28600 84.4% 100%); }
 .category_color_cat_Memory_Management_Failures { background: #6929c4; }
 .category_color_cat_Security_Misconfiguration { background: #1192e8; }
