@@ -1,12 +1,12 @@
-.chart-container-failed-tests { background: conic-gradient(#6929c4 0% 34.78%, #1192e8 34.78% 56.52%, #005d5d 56.52% 73.91%, #9f1853 73.91% 86.95%, #fa4d56 86.95% 91.3%, #570408 91.3% 95.65%, #198038 95.65% 100%); }
+.chart-container-failed-tests { background: conic-gradient(#6929c4 0% 33.33%, #1192e8 33.33% 50.0%, #005d5d 50.0% 66.67%, #9f1853 66.67% 79.17%, #fa4d56 79.17% 91.67%, #570408 91.67% 95.84%, #198038 95.84% 100%); }
 .chart-container-total-tests { background: conic-gradient(#002d9c 0% 24.28%, #ee538b 24.28% 47.4%, #005d5d 47.4% 65.9%, #6929c4 65.9% 77.46%, #1192e8 77.46% 84.4%, #b28600 84.4% 100%); }
 .category_color_cat_Memory_Management_Failures { background: #6929c4; }
 .category_color_cat_Security_Logging___Alerting_Failures { background: #1192e8; }
 .category_color_cat_Security_Misconfiguration { background: #005d5d; }
 .category_color_cat_Insecure_Design { background: #9f1853; }
-.category_color_cat_Data_Integrity_Failures { background: #fa4d56; }
-.category_color_cat_Mishandling_of_Exceptional_Conditions { background: #570408; }
-.category_color_cat_Session_Management { background: #198038; }
+.category_color_cat_Session_Management { background: #fa4d56; }
+.category_color_cat_Data_Integrity_Failures { background: #570408; }
+.category_color_cat_Mishandling_of_Exceptional_Conditions { background: #198038; }
 .category_color_cat_Authentication { background: #002d9c; }
 .category_color_cat_XSS { background: #ee538b; }
 .category_color_other { background: #b28600; }
